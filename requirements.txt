@@ -1,0 +1,31 @@
+# 실험에 사용한 환경(Python 3.10, CUDA 12.4)의 버전.
+# PyTorch 는 CUDA 버전에 맞는 휠을 먼저 설치한다:
+#   pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+torchvision==0.21.0
+
+# 지각 모델(GroundingDINO, SAM, Depth Anything V2)과 VLM 백본
+transformers==4.53.3
+accelerate==1.15.0
+huggingface_hub==0.36.2
+qwen-vl-utils==0.0.14
+timm==1.0.31
+
+# 영상·기하
+numpy==2.2.6
+opencv-python==5.1.0.95
+pillow==12.3.0
+scikit-learn==1.7.2
+scipy==1.15.3
+
+# 평가·그림
+rouge_score==0.1.2
+nltk==3.10.4
+matplotlib==3.10.9
+tqdm==4.70.1
+
+# 선택: 외부 API 기준선/심판 (scripts/run_api_frontier_baseline.py, scripts/run_dual_judge.py --mode api)
+openai==3.63.0
+# anthropic   # ANTHROPIC_API_KEY 로 Claude 심판을 쓸 때만
+# 선택: 모델 가중치 고속 다운로드 (scripts/run_v2_batch.py)
+hf_transfer==0.1.9

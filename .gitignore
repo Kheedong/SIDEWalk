@@ -1,0 +1,35 @@
+# ─────────────────────────────────────────────────────────────
+# 화이트리스트 방식: 기본은 전부 제외하고, 메인 방법론 코드만 추적한다.
+# 데이터셋(dataset/), 외부 저장소(walkvlm/, aris_repo/), 에이전트 설정(.agents/ .aris/ .claude/ .github/),
+# 지각 캐시·생성 결과·그림·논문 원고(eva_afford/cache*, outputs*, figures*, paper_*)는 올리지 않는다.
+# ─────────────────────────────────────────────────────────────
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+
+!/eva_afford/
+/eva_afford/*
+!/eva_afford/eva/
+!/eva_afford/scripts/
+!/eva_afford/tests/
+
+# 통로 수정 실험: 재현 스크립트와 프로토콜 문서만 (geometry/ cache/ outputs/ 등 산출물 제외)
+!/eva_afford/experiments/
+/eva_afford/experiments/*
+!/eva_afford/experiments/corridor_revision/
+/eva_afford/experiments/corridor_revision/*
+!/eva_afford/experiments/corridor_revision/*.py
+!/eva_afford/experiments/corridor_revision/*_protocol.md
+
+# Python 부산물
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 비밀 정보: 위 화이트리스트보다 뒤에 두어 항상 제외되게 한다
+.secrets/
+.env
+*.env
+*secret*
+*api_key*
